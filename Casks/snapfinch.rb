@@ -1,6 +1,6 @@
 cask "snapfinch" do
-  version "1.12.3"
-  sha256 "ccdd7030403d554fc60b27e54896a2d0037bb93d9488a5ced06bfb3ccd066469"
+  version "1.12.4"
+  sha256 "50e9425402bdecfbb55a7fd940da55f8d7b097dbe4845b9e95e152e93ee5357a"
 
   url "https://github.com/beemer2015/Snapfinch-releases/releases/download/v#{version}/Snapfinch-#{version}.zip"
   name "Snapfinch"
